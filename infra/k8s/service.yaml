@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dynamic-lamport-21b3542353-srv
+spec:
+  selector:
+    app: dynamic-lamport-21b3542353
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
